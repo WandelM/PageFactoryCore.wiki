@@ -15,7 +15,6 @@ How to use PageFacroty ?
 public TestClass
 {
 public PageFactory Pages { get; private set; }
-
 [OneTimeSetUp]
 public void OneTimeSetUp()
 {
